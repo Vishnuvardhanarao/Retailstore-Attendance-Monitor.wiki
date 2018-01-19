@@ -31,7 +31,7 @@ In order to run and test the app there has to be a simulator/emulator setup.
 * react 
 * android location service dialog box
 * react native aws3 
-*react native camera 
+* react native camera 
 * react native.env 
 * fcm 
 * geocoder 
